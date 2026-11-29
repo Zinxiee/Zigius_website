@@ -23,6 +23,10 @@ But when I got into my bunk in the dead of night, to my surprise, my bedsheets b
 
 My first assumption was that there were fireflies in my duvet! That or I was so sleep deprived that I was imagining it. No fireflies (I checked), turns out it was static electricity in the polyester duvet.
 
+
+
+
+
 The following day I visited the bustling Bapu Bazaar and had myself a refreshing raj kachori and warm pyaz kachori for lunch, alongside a citrusy mausambi juice. Unfortunately, I can't show you any of them because I was very hungry and ate them instantly!
 
 However, I can show you the AMAZING hot chocolate I had, which is hands down the best hot chocolate I've ever drunk.
