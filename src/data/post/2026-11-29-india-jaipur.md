@@ -23,9 +23,7 @@ But when I got into my bunk in the dead of night, to my surprise, my bedsheets b
 
 My first assumption was that there were fireflies in my duvet! That or I was so sleep deprived that I was imagining it. No fireflies (I checked), turns out it was static electricity in the polyester duvet.
 
-
-
-
+![]()
 
 The following day I visited the bustling Bapu Bazaar and had myself a refreshing raj kachori and warm pyaz kachori for lunch, alongside a citrusy mausambi juice. Unfortunately, I can't show you any of them because I was very hungry and ate them instantly!
 
@@ -51,7 +49,7 @@ After, we celebrated with a Kingfisher beer back at their hotel.
 
 Mahesh and I met the following day to visit the Albert Hall museum, the oldest museum of the state of Rajasthan. Among the ancient coins, vases, paintings, and statues rests a 2300 year-old mummy.
 
-Interestingly, despite not being part of the museums collection, I found that people kept asking for photos with me!
+Interestingly, despite not being part of the museum's collection, I found that people kept asking for photos with me!
 
 ![](~/assets/images/187241.jpg)
 
