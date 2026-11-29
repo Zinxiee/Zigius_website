@@ -181,11 +181,7 @@ My bus to Agra was the following day, but before then I had the chance to visit 
 
 ![](~/assets/images/187191.jpg)
 
- * .-.-.   .-.-.   .-.-.   .-.-.   .-.-.   .-.-.   .-.-.   .-.-*
-
- */ / \ \ / / \ \ / / \ \ / / \ \ / / \ \ / / \ \ / / \ \ / / \*
-
-*\`-'   \`-\`-'   \`-\`-'   \`-\`-'   \`-\`-'   \`-\`-'   \`-\`-'   \`-`-'*   
+｡･:\*:･ﾟ★｡･:\*:･ﾟ☆｡･:\*:･ﾟ★｡･:\*:･ﾟ☆
 
 One thing I've learnt during my time spent in India is that traffic follows the premise of "He Who Dares Wins". Typically, that means ignoring red lights and driving the wrong way down a main road on a bike, playing chicken with an SUV 5x your size. One hand on the handlebars and the other holding a phone for directions, turning back to your passenger and shouting "EXCITING" whilst they hold on for dear life - there are no seatbelts, and helmets are a luxury.
 
