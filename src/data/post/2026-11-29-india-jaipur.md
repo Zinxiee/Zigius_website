@@ -25,7 +25,7 @@ My first assumption was that there were fireflies in my duvet! That or I was so 
 
 ![]()
 
-°º¤ø,¸¸,ø¤º°\`°º¤ø,¸,ø¤°º¤ø,¸¸,ø¤º°\`°º¤ø,¸
+*°º¤ø,¸¸,ø¤º°`°º¤ø,¸,ø¤*
 
 The following day I visited the bustling Bapu Bazaar and had myself a refreshing raj kachori and warm pyaz kachori for lunch, alongside a citrusy mausambi juice. Unfortunately, I can't show you any of them because I was very hungry and ate them instantly!
 
@@ -185,7 +185,7 @@ My bus to Agra was the following day, but before then I had the chance to visit 
 
 ![]()
 
-°º¤ø,¸¸,ø¤º°\`°º¤ø,¸,ø¤°º¤ø,¸¸,ø¤º°\`°º¤ø,¸
+*°º¤ø,¸¸,ø¤º°`°º¤ø,¸,ø¤*
 
 One thing I've learnt during my time spent in India is that traffic follows the premise of "He Who Dares Wins". Typically, that means ignoring red lights and driving the wrong way down a main road on a bike, playing chicken with an SUV 5x your size. One hand on the handlebars and the other holding a phone for directions, turning back to your passenger and shouting "EXCITING" whilst they hold on for dear life - there are no seatbelts, and helmets are a luxury.
 
