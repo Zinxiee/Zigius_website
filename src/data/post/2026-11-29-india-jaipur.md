@@ -81,7 +81,7 @@ To round off the day, we decided to watch the highly anticipated Indian mytholog
 
 I was under the impression that I'd be able to get subtitles through an app supported by the cinema - the whole movie is in Hindi. 
 
-Unfortunately, that wasn't the case, and so I sat through all THREE AND A HALF HOURS of it not understanding a word. Cool effects though, I think I got the gist of the plot, especially with the audience cheering on the good guys. Favourite character was bird guy!
+Unfortunately, that wasn't the case, and so I sat through all **THREE AND A HALF HOURS** of it not understanding a word. Cool effects though, I think I got the gist of the plot, especially with the audience cheering on the good guys. Favourite character was bird guy!
 
 ![](~/assets/images/187230.jpg)
 
@@ -119,7 +119,7 @@ Aijaz and Ayan took us in their Tuk Tuks high up above the city skyline to a spo
 
 ![](~/assets/images/187218.jpg)
 
-Here's a picture of Aijaz launching a firework from his hand (DO NOT TRY AT HOME)
+Here's a picture of Aijaz launching a firework from his hand (**DO NOT TRY AT HOME**)
 
 ![](~/assets/images/187221.jpg)
 
@@ -183,6 +183,6 @@ My bus to Agra was the following day, but before then I had the chance to visit 
 
 ｡･:\*:･ﾟ★｡･:\*:･ﾟ☆｡･:\*:･ﾟ★｡･:\*:･ﾟ☆
 
-One thing I've learnt during my time spent in India is that traffic follows the premise of "He Who Dares Wins". Typically, that means ignoring red lights and driving the wrong way down a main road on a bike, playing chicken with an SUV 5x your size. One hand on the handlebars and the other holding a phone for directions, turning back to your passenger and shouting "EXCITING" whilst they hold on for dear life - there are no seatbelts, and helmets are a luxury.
+One thing I've learnt during my time spent in India is that traffic follows the premise of "He Who Dares Wins". Typically, that means ignoring red lights and driving the wrong way down a main road on a bike, playing chicken with an SUV 5x your size. One hand on the handlebars and the other holding a phone for directions, turning back to your passenger and shouting "**EXCITING**" whilst they hold on for dear life - there are no seatbelts, and helmets are a luxury.
 
 That being said, I've survived all of my rides across India. I guess sometimes it works to honk and hope!
