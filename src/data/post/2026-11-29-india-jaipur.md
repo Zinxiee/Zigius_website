@@ -139,6 +139,8 @@ We met Iris the following morning and she joined us for an adventure to Amer For
 
 ![](~/assets/images/187205.jpg)
 
+![](~/assets/images/187198.jpg)
+
 ![](~/assets/images/187206.jpg)
 
 ![](~/assets/images/187203.jpg)
@@ -146,3 +148,43 @@ We met Iris the following morning and she joined us for an adventure to Amer For
 ![](~/assets/images/187211.jpg)
 
 ![](~/assets/images/187209.jpg)
+
+From there we visited the Amer Stepwell, a 16th-century stepwell, and the nearby temple.
+
+![](~/assets/images/187199.jpg)
+
+![](~/assets/images/187196.jpg)
+
+![](~/assets/images/187202.jpg)
+
+After, Ayan and Aijaz took us to a block printing shop, where we were shown how traditional block printing is done in Jaipur. I picked out a block print fabric and had myself a shirt made!
+
+(You'll see that shirt features heavily in the Agra post)
+
+![](~/assets/images/187201.jpg)
+
+Once again, we ended the night with a cosy chai gathering.
+
+
+
+
+
+My bus to Agra was the following day, but before then I had the chance to visit Patrika Gate and Toran Dwar, two gateways built to celebrate Rajasthani architecture and craft.
+
+![](~/assets/images/187197.jpg)
+
+![](~/assets/images/187195.jpg)
+
+![](~/assets/images/187191.jpg)
+
+
+
+
+
+
+
+One thing I've learnt during my time spent in India is that traffic follows the premise of "He Who Dares Wins". Typically, that means ignoring red lights and driving the wrong way down a main road on a bike, playing chicken with an SUV 5x your size. One hand on the handlebars and the other holding a phone for directions, turning back to your passenger and shouting "EXCITING" whilst they hold on for dear life - there are no seatbelts, and helmets are a luxury.
+
+
+
+That being said, I've survived all of my rides across India. I guess sometimes it works to honk and hope!
