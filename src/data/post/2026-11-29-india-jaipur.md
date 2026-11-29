@@ -15,7 +15,7 @@ I post this from Chengdu, China, having moved on to the next leg of my adventure
 
 My time in Jaipur was a busy one. I've never had the opportunity to celebrate Diwali before, so it was great to do so in perhaps one of the best cities for it.
 
-![]()
+![](~/assets/images/187251.jpg)
 
 Travelling via bus from Udaipur, I arrived late in Jaipur but found my hostel just fine.
 
@@ -118,3 +118,31 @@ Here's a picture of Aijaz launching a firework from his hand (DO NOT TRY AT HOME
 ![](~/assets/images/187219.jpg)
 
 ![](~/assets/images/187216.jpg)
+
+On the way down we stopped for a closeup of the Jal Mahal, a floating palace of red sandstone.
+
+![](~/assets/images/187217.jpg)
+
+We ended the day with delicious Chai and great company!
+
+![](~/assets/images/187215.jpg)
+
+We met Iris the following morning and she joined us for an adventure to Amer Fort, the original royal residence (until it was shifted to the city palace), and Gaitore Ki Chhatriyan, the cremation site of the Kachhwaha Rajput kings who built and ruled Jaipur.
+
+![](~/assets/images/187212.jpg)
+
+![](~/assets/images/187207.jpg)
+
+![](~/assets/images/187200.jpg)
+
+![](~/assets/images/187204.jpg)
+
+![](~/assets/images/187205.jpg)
+
+![](~/assets/images/187206.jpg)
+
+![](~/assets/images/187203.jpg)
+
+![](~/assets/images/187211.jpg)
+
+![](~/assets/images/187209.jpg)
