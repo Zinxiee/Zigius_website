@@ -59,11 +59,13 @@ Interestingly, despite not being part of the museum's collection, I found that p
 
 That evening we explored Galta Ji temple, also known as the Monkey Temple, where over 5000 monkeys reside. 
 
-![](~/assets/images/187237.jpg)
-
 ![](~/assets/images/187236.jpg)
 
+![](~/assets/images/187237.jpg)
+
 ![](~/assets/images/187235.jpg)
+
+![](~/assets/images/189819.jpg)
 
 Across the complex, many shrines are dedicated to the Hindu monkey god Hanuman.
 
@@ -75,7 +77,9 @@ We then hiked up to the sun temple for a brilliant view of the city.
 
 ![](~/assets/images/187233.jpg)
 
-To round off the day, we decided to watch the highly anticipated Indian mythology movie recently released in theatres, "Ramayana", based on the Hindu epic poem of the same name. I was under the impression that I'd be able to get subtitles through an app supported by the cinema - the whole movie is in Hindi. Unfortunately, that wasn't the case, and so I sat through all THREE AND A HALF HOURS of it not understanding a word. Cool effects though, I think I got the gist of the plot, especially with the audience cheering on the good guys. Favourite character was bird guy.
+To round off the day, we decided to watch the highly anticipated Indian mythology movie recently released in theatres, "**Ramayana**", based on the Hindu epic poem of the same name. I was under the impression that I'd be able to get subtitles through an app supported by the cinema - the whole movie is in Hindi. 
+
+Unfortunately, that wasn't the case, and so I sat through all THREE AND A HALF HOURS of it not understanding a word. Cool effects though, I think I got the gist of the plot, especially with the audience cheering on the good guys. Favourite character was bird guy!
 
 ![](~/assets/images/187230.jpg)
 
@@ -167,10 +171,6 @@ After, Ayan and Aijaz took us to a block printing shop, where we were shown how 
 
 Once again, we ended the night with a cosy chai gathering.
 
-
-
-
-
 My bus to Agra was the following day, but before then I had the chance to visit Patrika Gate and Toran Dwar, two gateways built to celebrate Rajasthani architecture and craft.
 
 ![](~/assets/images/187197.jpg)
@@ -179,14 +179,8 @@ My bus to Agra was the following day, but before then I had the chance to visit 
 
 ![](~/assets/images/187191.jpg)
 
-
-
-
-
-
+![]()
 
 One thing I've learnt during my time spent in India is that traffic follows the premise of "He Who Dares Wins". Typically, that means ignoring red lights and driving the wrong way down a main road on a bike, playing chicken with an SUV 5x your size. One hand on the handlebars and the other holding a phone for directions, turning back to your passenger and shouting "EXCITING" whilst they hold on for dear life - there are no seatbelts, and helmets are a luxury.
-
-
 
 That being said, I've survived all of my rides across India. I guess sometimes it works to honk and hope!
