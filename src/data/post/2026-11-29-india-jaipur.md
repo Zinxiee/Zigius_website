@@ -78,3 +78,43 @@ To round off the day, we decided to watch the highly anticipated Indian mytholog
 ![](~/assets/images/187230.jpg)
 
 ![](~/assets/images/187223.jpg)
+
+On the morning of Diwali I met Miyu, a solo traveller from Japan. Together we visited Jaipur's City Palace, the former royal residence of the rulers of the Jaipur state.
+
+![](~/assets/images/187227.jpg)
+
+![](~/assets/images/187225.jpg)
+
+![](~/assets/images/187224.jpg)
+
+![](~/assets/images/187228.jpg)
+
+![](~/assets/images/187229.jpg)
+
+On the way through, we bumped into Sudi and Sonali from our hostel.
+
+![](~/assets/images/187226.jpg)
+
+On the way out we met Ayan and Zeeshan, Jaipur locals, and Alex from England. They rolled up to us in a tuk tuk and invited us for an adventure.
+
+I have a strict policy to never turn down an adventure, so we joined them, meeting up with the rest of their group Aijaz, Tom and Beth. 
+
+Aijaz and Ayan took us in their Tuk Tuks high up above the city skyline to a spot near Nahargarh Fort, to watch the Diwali fireworks and set off some of our own.
+
+![](~/assets/images/187252.jpg)
+
+![](~/assets/images/187222.jpg)
+
+![](~/assets/images/187213.jpg)
+
+![](~/assets/images/188652.jpg)
+
+![](~/assets/images/187218.jpg)
+
+Here's a picture of Aijaz launching a firework from his hand (DO NOT TRY AT HOME)
+
+![](~/assets/images/187221.jpg)
+
+![](~/assets/images/187219.jpg)
+
+![](~/assets/images/187216.jpg)
