@@ -77,7 +77,9 @@ We then hiked up to the sun temple for a brilliant view of the city.
 
 ![](~/assets/images/187233.jpg)
 
-To round off the day, we decided to watch the highly anticipated Indian mythology movie recently released in theatres, "**Ramayana**", based on the Hindu epic poem of the same name. I was under the impression that I'd be able to get subtitles through an app supported by the cinema - the whole movie is in Hindi. 
+To round off the day, we decided to watch the highly anticipated Indian mythology movie recently released in theatres, "**Ramayana**", based on the Hindu epic poem of the same name.
+
+I was under the impression that I'd be able to get subtitles through an app supported by the cinema - the whole movie is in Hindi. 
 
 Unfortunately, that wasn't the case, and so I sat through all THREE AND A HALF HOURS of it not understanding a word. Cool effects though, I think I got the gist of the plot, especially with the audience cheering on the good guys. Favourite character was bird guy!
 
@@ -101,7 +103,7 @@ On the way through, we bumped into Sudi and Sonali from our hostel.
 
 ![](~/assets/images/187226.jpg)
 
-On the way out we met Ayan and Zeeshan, Jaipur locals, and Alex from England. They rolled up to us in a tuk tuk and invited us for an adventure.
+As we left, we met Ayan and Zeeshan, Jaipur locals, and Alex from England. They rolled up to us in a tuk tuk and invited us for an adventure.
 
 I have a strict policy to never turn down an adventure, so we joined them, meeting up with the rest of their group Aijaz, Tom and Beth. 
 
