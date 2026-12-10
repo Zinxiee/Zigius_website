@@ -34,11 +34,13 @@ Anyway, that's some of the facts, here's the photoshoot!
 
 ![](~/assets/images/193028.jpg)
 
-![](~/assets/images/193043.jpg)
+![](~/assets/images/195773.jpg)
 
 ![](~/assets/images/193045.jpg)
 
 ![](~/assets/images/193024.jpg)
+
+![](~/assets/images/195777.jpg)
 
 ![](~/assets/images/193049.jpg)
 
