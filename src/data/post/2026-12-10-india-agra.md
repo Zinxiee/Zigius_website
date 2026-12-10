@@ -96,7 +96,7 @@ On our way around we bumped into Iris and Arlo, who we'd met in Jaipur!
 
 ![](~/assets/images/193035.jpg)
 
-![](~/assets/images/195768.jpg)
+![](~/assets/images/195771.jpg)
 
 ![](~/assets/images/193011.jpg)
 
