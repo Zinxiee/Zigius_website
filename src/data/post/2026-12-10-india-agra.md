@@ -30,7 +30,7 @@ I found it amazing that the text and artwork you see on the white marble is inla
 
 Anyway, that's some of the facts, here's the photoshoot!
 
-![](~/assets/images/195763.jpg)
+![](~/assets/images/195772.jpg)
 
 ![](~/assets/images/193028.jpg)
 
@@ -73,8 +73,6 @@ Anyway, that's some of the facts, here's the photoshoot!
 ![](~/assets/images/193017.jpg)
 
 ![](~/assets/images/193051.jpg)
-
-
 
 ![](~/assets/images/193015.jpg)
 
