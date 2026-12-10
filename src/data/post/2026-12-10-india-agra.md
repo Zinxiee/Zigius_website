@@ -85,3 +85,19 @@ Anyway, that's some of the facts, here's the photoshoot!
 ![](~/assets/images/193040.jpg)
 
 ![](~/assets/images/193041.jpg)
+
+![](~/assets/images/193022.jpg)
+
+![](~/assets/images/193014.jpg)
+
+On our way around we bumped into Iris and Arlo, who we'd met in Jaipur!
+
+![](~/assets/images/193035.jpg)
+
+![](~/assets/images/195768.jpg)
+
+![](~/assets/images/193011.jpg)
+
+![](~/assets/images/193038.jpg)
+
+![](~/assets/images/193031.jpg)
