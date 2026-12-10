@@ -46,8 +46,6 @@ Anyway, that's some of the facts, here's the photoshoot!
 
 ![](~/assets/images/193023.jpg)
 
-
-
 ![](~/assets/images/193042.jpg)
 
 ![](~/assets/images/193044.jpg)
@@ -55,3 +53,9 @@ Anyway, that's some of the facts, here's the photoshoot!
 ![](~/assets/images/193026.jpg)
 
 ![](~/assets/images/193046.jpg)
+
+![](~/assets/images/193037.jpg)
+
+![](~/assets/images/193050.jpg)
+
+![](~/assets/images/193027.jpg)
