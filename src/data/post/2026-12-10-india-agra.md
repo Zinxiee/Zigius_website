@@ -46,6 +46,8 @@ Anyway, that's some of the facts, here's the photoshoot!
 
 ![](~/assets/images/193052.jpg)
 
+
+
 ![](~/assets/images/193025.jpg)
 
 ![](~/assets/images/193023.jpg)
@@ -59,6 +61,8 @@ Anyway, that's some of the facts, here's the photoshoot!
 ![](~/assets/images/193046.jpg)
 
 ![](~/assets/images/193037.jpg)
+
+Shout-out to Mahesh for being such a good cameraman, the only pose I knew before this trip was double thumbs up 👍👍
 
 ![](~/assets/images/193050.jpg)
 
