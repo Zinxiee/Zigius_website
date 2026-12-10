@@ -100,4 +100,12 @@ On our way around we bumped into Iris and Arlo, who we'd met in Jaipur!
 
 ![](~/assets/images/193038.jpg)
 
+After the Taj Mahal visit, Mahesh and I caught a bus to Delhi and then onto Dharamshala, home to the Tibetan government in exile, the location of my next post.
+
+Currently that blog post is still a draft, so I'll get to writing it as soon as I can (hopefully before I fly to Thailand on the 18th December!)
+
+ 
+
+Till then, take care! :)
+
 ![](~/assets/images/193031.jpg)
