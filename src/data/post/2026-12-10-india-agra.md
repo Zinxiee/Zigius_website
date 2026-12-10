@@ -18,6 +18,8 @@ Agra was a short trip. I arrived and met Mahesh for a late dinner, slept for (at
 
 The rest of this post is going to be a few facts about the Taj Mahal, and then a shameless photoshoot (it's one of the 7 wonders, you can't blame me!)
 
+｡･:\*:･ﾟ★｡･:\*:･ﾟ☆｡･:\*:･ﾟ★｡･:\*:･ﾟ☆
+
 Commissioned in 1631 by Shah Jahan, the 5th Mughal emperor, the Taj Mahal was built as a tomb for his beloved wife, Mumtaz Mahal. Devastated by her passing, he dedicated this magnificent monument to her memory. Arguably the grandest expression of love and grief ever dedicated to a single person!
 
 It's believed to have taken 22 years to build, at a cost of ≈₹32 million (Indian rupees) at the time, which is ≈₹92.7 billion or ≈$1 billion (USD) today.
@@ -72,7 +74,7 @@ Anyway, that's some of the facts, here's the photoshoot!
 
 ![](~/assets/images/193051.jpg)
 
-![](~/assets/images/195762.jpg)
+
 
 ![](~/assets/images/193015.jpg)
 
@@ -103,8 +105,6 @@ On our way around we bumped into Iris and Arlo, who we'd met in Jaipur!
 After the Taj Mahal visit, Mahesh and I caught a bus to Delhi and then onto Dharamshala, home to the Tibetan government in exile, the location of my next post.
 
 Currently that blog post is still a draft, so I'll get to writing it as soon as I can (hopefully before I fly to Thailand on the 18th December!)
-
- 
 
 Till then, take care! :)
 
