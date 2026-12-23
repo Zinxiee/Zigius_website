@@ -1,0 +1,34 @@
+---
+title: India, Dharamshala
+publishDate: 2026-12-23T15:55:00.000+07:00
+image: ~/assets/images/181404.jpg
+excerpt: >-
+  Dharamshala, my last stop in India. Many travellers come here to hike the
+  smaller Himalayan mountain ranges or to visit the quiet mountain town of
+  McLeod Ganj, where the Dalai Lama resides.
+
+
+  Standing less than 100m away from the Dalai Lama, I was refused a meeting with him. 
+
+  But, after much patience and luck, I managed to finally secure an appointment with his Holiness, and on my very last day, I got to meet him.
+draft: false
+---
+Tashi Delek World!
+
+This post is about my last stop in India, back in November.
+
+Mahesh and I arrived in Dharamshala via an overnight bus from Delhi, where we stayed in a Harry Potter themed hostel.
+
+![](~/assets/images/203749.jpg)
+
+![](~/assets/images/203736.jpg)
+
+I met the world's oldest mountain range, the Aravalli mountains, back in Udaipur. In Dharamshala I experienced a taste of the youngest mountain range in the world, the Himalayas.
+
+Mahesh and I decided to hike to Triund, a mountain meadow in the smaller mountain ranges of the Himalayas, early morning on the 14th November.
+
+Leaving at 5:30am, we watched the sunrise on our ascent and made it to the Triund viewpoint (2875m) for 9:30am.
+
+![](~/assets/images/203767.jpg)
+
+![](~/assets/images/203794.jpg)
