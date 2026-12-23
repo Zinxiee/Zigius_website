@@ -129,6 +129,10 @@ Earlier that morning, after a stop in at the Dalai Lama Temple, I had a local bu
 
 ![](~/assets/images/203802.jpg)
 
+![](~/assets/images/203756.jpg)
+
+![](~/assets/images/203755.jpg)
+
 Now my reason for visiting the Dalai Lama temple was to see about getting an appointment to visit His Holiness, the man himself. 
 
 At 91 years, the Dalai Lama is a very elusive man. From what I'd read, public appointments with him are very hard to come by and to get one you should be emailing AT LEAST 6 months in advance. Seeing as I'd emailed less than a week prior, I was hoping to try my limited charm.
