@@ -38,3 +38,11 @@ Leaving at 5:30am, we watched the sunrise on our ascent and made it to the Triun
 ![](~/assets/images/203793.jpg)
 
 ![](~/assets/images/203792.jpg)
+
+![](~/assets/images/203790.jpg)
+
+![](~/assets/images/203786.jpg)
+
+![](~/assets/images/203789.jpg)
+
+![](~/assets/images/203788.jpg)
