@@ -10,7 +10,7 @@ excerpt: >-
 
   Standing less than 100m away from the Dalai Lama, I was refused a meeting with him. 
 
-  But, after much patience and luck, I managed to finally secure an appointment with his Holiness, and on my very last day, I got to meet him.
+  But, after much patience and luck, I managed to finally secure an appointment with His Holiness, and on my very last day, I got to meet him.
 draft: false
 ---
 Tashi Delek World!
