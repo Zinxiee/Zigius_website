@@ -102,3 +102,73 @@ Arriving back just as the sun set, my trek down the mountain was powered by Oliv
 ![](~/assets/images/203774.jpg)
 
 ![](~/assets/images/203758.jpg)
+
+I heard nothing from Mahesh the following day, and when the evening rolled around I began to get worried.
+
+And then... CONTACT!
+
+Mahesh had survived the mountain!!
+
+Yes, he'd almost frozen to death, and had to beg the campsite to give him a discount because he'd lost half the money he'd carried with him, but he'd made it back down alive.
+
+
+
+｡･::･ﾟ★｡･::･ﾟ☆｡･::･ﾟ★｡･::･ﾟ☆
+
+
+
+
+
+Earlier that morning, after a stop in at the Dalai Lama Temple, I had a local buffet breakfast with Tibetan monks, where I enjoyed some Tibetan food and Tibetan butter tea.
+
+![](~/assets/images/203754.jpg)
+
+![](~/assets/images/203753.jpg)
+
+![](~/assets/images/203798.jpg)
+
+![](~/assets/images/203802.jpg)
+
+Now my reason for visiting the Dalai Lama temple was to see about getting an appointment to visit His Holiness, the man himself. 
+
+At 91 years, the Dalai Lama is a very elusive man. From what I'd read, public appointments with him are very hard to come by and to get one you should be emailing AT LEAST 6 months in advance. Seeing as I'd emailed less than a week prior, I was hoping to try my limited charm.
+
+
+
+It did not work.
+
+
+
+One morning I waited to join the blessing line for the Dalai Lama. I arrived before 7am when the crowd was under 10 people.
+
+For 3 hours I waited, as that small group grew into the hundreds.
+
+And as those with appointments were checked in and sent through, the crowd shrank until again I was part of another small group, a group without appointments. At which point we were turned away.
+
+Standing less than 100m from the Dalai Lama, I did not meet him. Hidden inside his complex, it seemed unlikely that I would even get the chance to see him whilst I was here.
+
+
+
+For 3 days I had arrived early at the temple, and waited patiently in queues. Each time I was denied or turned away.
+
+Seeing as it was unlikely I would see the Dalai Lama, I got the next best thing...
+
+![](~/assets/images/203742.jpg)
+
+Then, on the evening before my last day I made a final plea.
+
+After so many days of waiting for an opportunity to see the Dalai Lama, I had almost completely given up hope of getting an appointment.
+
+And that's when I got the email confirmation!
+
+![](~/assets/images/203738.png)
+
+On the morning of the 17th I had the privilege of meeting His Holiness the Dalai Lama. Hundreds of us stood in silence as he arrived in a golf cart. So quiet, you could hear the gentle morning wind.
+
+
+
+I offered a Khata, a traditional ceremonial scarf which I'd bought from the local market. It was then blessed and placed around my neck.
+
+
+
+When I got the chance to meet His Holiness I said only two words as he clasped my hands. "Tashi Delek" (བཀྲ་ཤིས་བདེ་ལེགས།), the Tibetan greeting of good fortune.
