@@ -33,6 +33,8 @@ Leaving at 5:30am, we watched the sunrise on our ascent and made it to the Triun
 
 ![](~/assets/images/203794.jpg)
 
+![](~/assets/images/203759.jpg)
+
 ![](~/assets/images/203787.jpg)
 
 ![](~/assets/images/203793.jpg)
@@ -68,3 +70,21 @@ Leaving at 5:30am, we watched the sunrise on our ascent and made it to the Triun
 ![](~/assets/images/203777.jpg)
 
 ![](~/assets/images/203768.jpg)
+
+But we decided to go further. At 12:30pm, after lunch, we arrived at the snow line sitting at 3200m.
+
+![](~/assets/images/203770.jpg)
+
+![](~/assets/images/203779.jpg)
+
+![](~/assets/images/203775.jpg)
+
+![](~/assets/images/203764.jpg)
+
+This is the point where Mahesh and I decided to go our separate ways. To make it back before sunset, I decided to hike back down the mountain. But Mahesh, with nothing but my borrowed sling bag, a single bottle of water, half a charged phone, a fleece and some crocs, decided to go further.
+
+These are the last few images I took of Mahesh as he ventured into the freezing wild
+
+![](~/assets/images/203766.jpg)
+
+![](~/assets/images/203765.jpg)
