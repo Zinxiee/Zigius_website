@@ -83,8 +83,22 @@ But we decided to go further. At 12:30pm, after lunch, we arrived at the snow li
 
 This is the point where Mahesh and I decided to go our separate ways. To make it back before sunset, I decided to hike back down the mountain. But Mahesh, with nothing but my borrowed sling bag, a single bottle of water, half a charged phone, a fleece and some crocs, decided to go further.
 
-These are the last few images I took of Mahesh as he ventured into the freezing wild
+These are the last few images I took of Mahesh as he ventured into the freezing wild.
 
 ![](~/assets/images/203766.jpg)
 
 ![](~/assets/images/203765.jpg)
+
+Arriving back just as the sun set, my trek down the mountain was powered by Olivia Rodrigo, the C418 Minecraft soundtrack, and Frank Sinatra.
+
+![](~/assets/images/203776.jpg)
+
+![](~/assets/images/203760.jpg)
+
+![](~/assets/images/203761.jpg)
+
+![](~/assets/images/203778.jpg)
+
+![](~/assets/images/203774.jpg)
+
+![](~/assets/images/203758.jpg)
