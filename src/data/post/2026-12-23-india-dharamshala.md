@@ -23,6 +23,12 @@ Mahesh and I arrived in Dharamshala via an overnight bus from Delhi, where we st
 
 ![](~/assets/images/203736.jpg)
 
+![](~/assets/images/203795.jpg)
+
+![](~/assets/images/203797.jpg)
+
+![](~/assets/images/203796.jpg)
+
 I met the world's oldest mountain range, the Aravalli mountains, back in Udaipur. In Dharamshala I experienced a taste of the youngest mountain range in the world, the Himalayas.
 
 Mahesh and I decided to hike to Triund, a mountain meadow in the smaller mountain ranges of the Himalayas, early morning on the 14th November.
@@ -165,21 +171,13 @@ When I got the chance to meet His Holiness I said only two words as he clasped m
 
 On the way out I met the gentleman who refused my appointmentless visit the previous day. "Zachary!" he said as he high-fived me with a smile. He explained how typically the office must reject people without appointments. But an exception was made for me because this was my last day in McLeod Ganj and I had made such an effort (waiting day after day) that my name was appended to the appointment list.
 
-
-
 Afterwards, an elderly monk passed me after my blessing and asked to see the items I was given after my appointment. She showed me by demonstration how to use the blessed items and then took me by the hand and guided me around the monastery to show me how she prayed. We didn't speak any compatible language, but we understood each other anyway.
-
-
 
 I couldn't help but notice an image of the Dalai Lama's ancestral residence, Potala Palace, whilst visiting the Dalai Lama Temple in McLeod Ganj. When the Dalai Lama fled Tibet in 1959, it was one of the many things he left behind. It takes a lot to let something go, and for that I have a lot of respect.
 
 ![](~/assets/images/203746.jpg)
 
 ｡･::･ﾟ★｡･::･ﾟ☆｡･::･ﾟ★｡･::･ﾟ☆
-
-
-
-
 
 On November 16th, Mahesh took his bus to Manali. 
 
