@@ -33,6 +33,10 @@ Mahesh and I arrived in Dharamshala via an overnight bus from Delhi, where we st
 
 ![](~/assets/images/203804.jpg)
 
+![](~/assets/images/203801.jpg)
+
+
+
 ![](~/assets/images/203797.jpg)
 
 ![](~/assets/images/203800.jpg)
@@ -208,6 +212,8 @@ This is my last entry for India, and I just wanted to say this. The Indian peopl
 Goodbye for now India, I hope I can return someday.
 
 ![](~/assets/images/203740.jpg)
+
+![](~/assets/images/203731.jpg)
 
 ![](~/assets/images/203752.jpg)
 
