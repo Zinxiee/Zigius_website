@@ -175,6 +175,8 @@ When I got the chance to meet His Holiness I said only two words as he clasped m
 
 ![](~/assets/images/203729.jpg)
 
+![](~/assets/images/203734.jpg)
+
 ![](~/assets/images/203732.jpg)
 
 On the way out I met the gentleman who refused my appointmentless visit the previous day. "Zachary!" he said as he high-fived me with a smile. He explained how typically the office must reject people without appointments. But an exception was made for me because this was my last day in McLeod Ganj and I had made such an effort (waiting day after day) that my name was appended to the appointment list.
@@ -195,12 +197,14 @@ It was sad to say goodbye, seeing as I'd spent many of my adventures in India wi
 
 ![](~/assets/images/203735.jpg)
 
-
-
 This is my last entry for India, and I just wanted to say this. The Indian people are so friendly and hospitable. I met so many people during my trip, sat opposite them at the airport, chatted with them at lunch. I've had some great recommendations for places to visit if I get the chance to return to India, especially considering that I didn't get a chance to go East or South! In fact, during my time here, I barely visited a fraction of what India has to offer!
 
 Goodbye for now India, I hope I can return someday.
 
 ![](~/assets/images/203740.jpg)
+
+![](~/assets/images/203752.jpg)
+
+
 
 ![](~/assets/images/203730.jpg)
