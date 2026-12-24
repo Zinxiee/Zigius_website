@@ -25,6 +25,10 @@ Mahesh and I arrived in Dharamshala via an overnight bus from Delhi, where we st
 
 ![](~/assets/images/203795.jpg)
 
+![](~/assets/images/203744.jpg)
+
+![](~/assets/images/203804.jpg)
+
 ![](~/assets/images/203797.jpg)
 
 ![](~/assets/images/203796.jpg)
@@ -187,7 +191,11 @@ On November 16th, Mahesh took his bus to Manali.
 
 It was sad to say goodbye, seeing as I'd spent many of my adventures in India with him. But we both had much more adventure to look forward to. He was to spend the next month travelling the Himachal Pradesh region and witnessing its staggering beauty, whilst I was off to China, flying into the cyberpunk city of Chongqing.
 
+![](~/assets/images/203806.jpg)
+
 ![](~/assets/images/203735.jpg)
+
+
 
 This is my last entry for India, and I just wanted to say this. The Indian people are so friendly and hospitable. I met so many people during my trip, sat opposite them at the airport, chatted with them at lunch. I've had some great recommendations for places to visit if I get the chance to return to India, especially considering that I didn't get a chance to go East or South! In fact, during my time here, I barely visited a fraction of what India has to offer!
 
