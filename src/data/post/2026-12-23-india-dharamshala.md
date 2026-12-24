@@ -35,11 +35,11 @@ Mahesh and I arrived in Dharamshala via an overnight bus from Delhi, where we st
 
 ![](~/assets/images/203801.jpg)
 
-
-
 ![](~/assets/images/203797.jpg)
 
 ![](~/assets/images/203800.jpg)
+
+![](~/assets/images/203805.jpg)
 
 ![](~/assets/images/203796.jpg)
 
@@ -116,6 +116,8 @@ Arriving back just as the sun set, my trek down the mountain was powered by Oliv
 ![](~/assets/images/203760.jpg)
 
 ![](~/assets/images/203761.jpg)
+
+![](~/assets/images/204511.jpg)
 
 ![](~/assets/images/203778.jpg)
 
