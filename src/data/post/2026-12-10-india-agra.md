@@ -46,8 +46,6 @@ Anyway, that's some of the facts, here's the photoshoot!
 
 ![](~/assets/images/193052.jpg)
 
-
-
 ![](~/assets/images/193025.jpg)
 
 ![](~/assets/images/193023.jpg)
@@ -93,6 +91,10 @@ Shout-out to Mahesh for being such a good cameraman, the only pose I knew before
 ![](~/assets/images/193041.jpg)
 
 ![](~/assets/images/193022.jpg)
+
+![](~/assets/images/203747.jpg)
+
+![](~/assets/images/203748.jpg)
 
 ![](~/assets/images/193014.jpg)
 
